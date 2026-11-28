@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sema Uysal Zeybek · MasterClass Eğitimleri</title>
+<meta name="description" content="Uzm. Ecz. Sema Uysal Zeybek'in eczacılar için MasterClass eğitimleri: yaklaşan canlı eğitimler, kayıtla izlenen programlar ve iletişim.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="Sema Uysal Zeybek · MasterClass Eğitimleri">
+<meta property="og:description" content="Yaklaşan eğitimler ve kayıt linkleri tek sayfada.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/sema.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mavi:#1B458F; --mavi-k:#143670; --turuncu:#E4683A; --krem:#FBF5EE; --seftali:#F6E4D4;
+  --yazi:#1D293D; --gri:#60697B; --cizgi:rgba(29,41,61,.09);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--yazi);background:var(--krem);min-height:100vh;line-height:1.45;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+
+/* arka plan: noktalı yörünge halkaları (afişlerdeki motif) */
+.bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg svg{position:absolute}
+.bg .r1{width:520px;top:-230px;right:-260px;opacity:.4}
+.bg .r2{width:380px;bottom:-170px;left:-190px;opacity:.35}
+.bg::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(120% 60% at 50% 0%,rgba(246,228,212,.9),transparent 60%)}
+
+.wrap{position:relative;z-index:1;max-width:468px;margin:0 auto;padding:28px 18px calc(84px + env(safe-area-inset-bottom))}
+
+/* başlık */
+.hero{text-align:center;padding-top:6px}
+.portre{position:relative;width:120px;height:120px;margin:4px auto 24px}
+.portre img{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;
+  box-shadow:0 10px 30px -12px rgba(27,69,143,.45);border:3px solid #fff}
+.portre svg{position:absolute;inset:-14px;width:148px;height:148px;animation:don 60s linear infinite}
+@keyframes don{to{transform:rotate(360deg)}}
+.logo{height:30px;width:auto;margin:0 auto 8px;display:block}
+.unvan{font-size:13.5px;color:var(--gri);letter-spacing:.01em}
+.unvan b{color:var(--yazi);font-weight:600}
+.slogan{font-family:var(--serif);font-size:21px;line-height:1.25;margin:14px auto 0;max-width:330px;font-weight:500}
+.slogan i{color:var(--turuncu)}
+.sosyal{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.sosyal a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#fff;
+  border:1px solid var(--cizgi);color:var(--mavi);transition:transform .2s,background .2s}
+.sosyal a:active{transform:scale(.92)}
+.sosyal svg{width:18px;height:18px}
+
+/* bölüm başlığı */
+.bolum{display:flex;align-items:center;gap:10px;margin:30px 2px 12px;font-size:11.5px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--mavi)}
+.bolum::before{content:"";width:22px;height:2px;background:var(--turuncu);border-radius:2px}
+.bolum span{margin-left:auto;font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--gri);font-size:12px}
+
+/* öne çıkan (sıradaki) */
+.one{position:relative;display:block;margin-top:26px;border-radius:22px;padding:22px 20px 20px;color:#fff;
+  background:linear-gradient(150deg,#21519F 0%,var(--mavi) 45%,var(--mavi-k) 100%);overflow:hidden;
+  box-shadow:0 22px 40px -22px rgba(20,54,112,.75)}
+.one .halka{position:absolute;right:-70px;top:-70px;width:230px;opacity:.9}
+.one .ust{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.one .ust .nokta{width:7px;height:7px;border-radius:50%;background:var(--turuncu);box-shadow:0 0 0 0 rgba(228,104,58,.7);animation:nabiz 2s infinite}
+@keyframes nabiz{70%{box-shadow:0 0 0 8px rgba(228,104,58,0)}100%{box-shadow:0 0 0 0 rgba(228,104,58,0)}}
+.one h2{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.15;margin:12px 0 4px;max-width:88%;position:relative}
+.one h2 i{display:block;color:#F7B190;font-size:19px;margin-top:4px}
+.one .bilgi{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 16px;position:relative}
+.one .bilgi span{font-size:12.5px;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16)}
+.one .alt{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative}
+.one .geri{font-size:13px;line-height:1.3;opacity:.92}
+.one .geri b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--mavi);font-weight:700;font-size:14.5px;
+  padding:12px 16px;border-radius:14px;white-space:nowrap;transition:transform .2s}
+.one:active .btn{transform:scale(.96)}
+.btn svg{width:16px;height:16px}
+.rozet{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#9A3B16;background:#FCE3D6;
+  padding:4px 9px;border-radius:99px;margin-top:8px}
+.rozet svg{width:12px;height:12px}
+.one .rozet{background:var(--turuncu);color:#fff;margin:0 0 0;position:relative}
+
+/* liste kartları */
+.liste{display:flex;flex-direction:column;gap:10px}
+.kart{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--cizgi);border-radius:18px;padding:14px 14px 14px 12px;
+  box-shadow:0 1px 0 rgba(29,41,61,.03),0 10px 24px -20px rgba(29,41,61,.35);transition:transform .2s,box-shadow .2s}
+.kart:active{transform:scale(.985)}
+@media (hover:hover){.kart:hover{transform:translateY(-2px);box-shadow:0 16px 30px -20px rgba(27,69,143,.45)}}
+.tarih{flex:0 0 58px;height:64px;border-radius:14px;background:var(--seftali);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tarih b{font-family:var(--serif);font-size:26px;line-height:1;font-weight:600;color:var(--mavi)}
+.tarih small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--turuncu);margin-top:4px}
+.tarih.yuz{background:var(--mavi)} .tarih.yuz b{color:#fff} .tarih.yuz small{color:#F7B190}
+.tarih.kayit{background:#EEF2F9}
+.tarih.kayit svg{width:24px;height:24px;color:var(--mavi)}
+.metin{flex:1;min-width:0}
+.tur{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gri)}
+.metin h3{font-family:var(--serif);font-weight:500;font-size:17.5px;line-height:1.2;margin:2px 0 3px}
+.metin h3 i{display:block;color:var(--turuncu);font-size:14.5px;margin-top:1px}
+.metin p{font-size:12.5px;color:var(--gri)}
+.ok{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--krem);color:var(--mavi)}
+.ok svg{width:15px;height:15px}
+
+/* whatsapp + alt bağlantılar */
+.wa{display:flex;align-items:center;gap:14px;margin-top:26px;padding:16px 16px;border-radius:18px;background:var(--yazi);color:#fff;transition:transform .2s}
+.wa:active{transform:scale(.985)}
+.wa .ik{flex:0 0 42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#25D366}
+.wa .ik svg{width:22px;height:22px}
+.wa b{display:block;font-family:var(--serif);font-weight:500;font-size:17.5px}
+.wa span{font-size:12.5px;opacity:.75}
+.wa .ok{background:rgba(255,255,255,.1);color:#fff}
+.diger{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.diger a{background:rgba(255,255,255,.7);border:1px solid var(--cizgi);border-radius:14px;padding:13px 14px;font-weight:600;font-size:14px;
+  display:flex;align-items:center;justify-content:space-between;color:var(--mavi)}
+.diger a svg{width:14px;height:14px;opacity:.7}
+.not{font-size:12px;color:var(--gri);text-align:center;margin-top:18px;line-height:1.5}
+.alt-imza{margin-top:26px;text-align:center}
+.alt-imza img{height:22px;opacity:.55}
+
+.cerez{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:5;max-width:444px;margin:0 auto;
+  display:flex;align-items:center;gap:12px;background:rgba(29,41,61,.94);color:#fff;font-size:12px;line-height:1.4;padding:10px 10px 10px 14px;border-radius:14px;
+  box-shadow:0 12px 30px -12px rgba(0,0,0,.4)}
+.cerez a{text-decoration:underline}
+.cerez button{flex:0 0 auto;border:0;background:#fff;color:var(--yazi);font:600 12.5px var(--sans);padding:8px 12px;border-radius:10px;cursor:pointer}
+/* giriş animasyonu */
+.g{opacity:0;transform:translateY(12px);animation:gel .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes gel{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.g{animation:none;opacity:1;transform:none}.portre svg,.one .ust .nokta{animation:none}}
+@media (min-width:700px){.wrap{padding-top:56px}}
+</style>
+<!-- Meta Pixel (Sema Uysal, semauysal.com ile aynı) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1724473832174750');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1724473832174750&ev=PageView&noscript=1" alt=""></noscript>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <svg class="r1" viewBox="0 0 200 200"><g id="halka"></g></svg>
+  <svg class="r2" viewBox="0 0 200 200"><g id="halka2"></g></svg>
+</div>
+
+<main class="wrap">
+  <header class="hero g" style="animation-delay:.05s">
+    <div class="portre">
+      <svg viewBox="0 0 148 148" aria-hidden="true" id="portreHalka"></svg>
+      <img src="img/sema.webp" alt="Uzm. Ecz. Sema Uysal Zeybek" width="120" height="120" onerror="this.src='img/sema.jpg'">
+    </div>
+    <img class="logo" src="img/logo.png" alt="Sema Uysal">
+    <p class="unvan"><b>Uzm. Ecz. Sema Uysal Zeybek</b><br>Eczacılar için MasterClass eğitimleri</p>
+    <p class="slogan">Eczane pratiğinde <i>gerçekten</i> kullanacağınız bilgi.</p>
+    <nav class="sosyal" aria-label="Sosyal medya">
+      <a href="https://www.youtube.com/@eczsemauysalzeybek" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.4 3.1-5.4 3.1Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/semauysalzeybek/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2ZM8 19H5V9.5h3V19ZM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5ZM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3a3.2 3.2 0 0 1 2.8-1.6c3 0 3.6 2 3.6 4.6V19Z"/></svg></a>
+      <a href="https://www.facebook.com/sema.uysal.zeybek.2025/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.1L14.1 2C10.5 2 9.8 4.7 9.8 6.4v2.1H7.5V12h2.3v10H14V12h3l.4-3.5H14Z"/></svg></a>
+      <a href="https://www.semauysal.com/" data-utm="site" target="_blank" rel="noopener" aria-label="Web sitesi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5"/></svg></a>
+    </nav>
+  </header>
+
+  <a class="one g" id="one" style="animation-delay:.15s" target="_blank" rel="noopener"></a>
+
+  <div class="bolum g" style="animation-delay:.25s" id="yaklasanBaslik">Yaklaşan eğitimler <span id="donem"></span></div>
+  <div class="liste" id="yaklasan"></div>
+
+  <div class="bolum g" style="animation-delay:.35s">Kayıtla hemen başla <span>Kendi temponda</span></div>
+  <div class="liste" id="kayit"></div>
+
+  <a class="wa g" style="animation-delay:.45s" target="_blank" rel="noopener"
+     href="https://wa.me/905320580330?text=Merhaba%2C%20e%C4%9Fitimler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">
+    <span class="ik"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></span>
+    <span style="flex:1"><b>Hangi eğitim size uygun?</b><span>WhatsApp'tan yazın, ekibimiz yardımcı olsun.</span></span>
+    <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+  </a>
+
+  <div class="diger g" style="animation-delay:.5s">
+    <a href="https://www.semauysal.com/egitimler" data-utm="tum_egitimler" target="_blank" rel="noopener">Tüm eğitimler <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a href="https://www.semauysal.com/danismanlik" data-utm="danismanlik" target="_blank" rel="noopener">Danışmanlık <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  </div>
+
+  <p class="not g" style="animation-delay:.55s">Eczacı, yardımcı eczacı ve öğrenci için ayrı fiyatlar vardır.<br>Kayıt ücreti, kayıt dönemi ilerledikçe artar.</p>
+  <div class="alt-imza g" style="animation-delay:.6s"><img src="img/logo.png" alt=""></div>
+</main>
+
+<div class="cerez" id="cerez" hidden>
+  <span>Size daha iyi hizmet sunmak için çerezler kullanıyoruz. <a href="https://www.semauysal.com/sozlesme/cerez-politikasi,25" target="_blank" rel="noopener">Çerez politikası</a></span>
+  <button type="button" id="cerezTamam">Kabul et</button>
+</div>
+
+<script>
+/* ====== AYARLAR: eğitimler (kaynak semauysal.com, 27 Kasım 2026) ======
+   bas: başlangıç tarihi (YYYY-AA-GG). Tarihi geçen eğitim "Kayıtla hemen başla" listesine iner.
+   fiyat: [etiket, son gün] sırayla; günü geçen basamak gizlenir.                          */
+const SITE = "https://www.semauysal.com";
+const EGITIMLER = [
+  {id:"leke", url:"/egitim/32/dermokozmetik-odak-egitimi-hiperpigmentasyon-ve-melazma", tur:"Dermokozmetik odak",
+   ad:"Leke Yönetimi", alt:"Hiperpigmentasyon ve melazma", bas:"2026-12-08", bilgi:["Canlı online","3 hafta","6 saat"],
+   fiyat:[["Avantajlı fiyat","2026-11-29"]]},
+  {id:"glp1", url:"/egitim/31/otc-odak-egitimi-glp-1-caginda-metabolik-saglik", tur:"OTC odak",
+   ad:"GLP-1 Çağında Metabolik Sağlık", alt:"ve destekleyici takviyeler", bas:"2026-12-10", bilgi:["Canlı online","3 hafta","6 saat"],
+   fiyat:[["Erken kayıt","2026-11-28"]]},
+  {id:"otc", url:"/egitim/29/otc-masterclass-yeni-donem", tur:"Yeni dönem",
+   ad:"OTC MasterClass", alt:"", bas:"2026-12-13", bilgi:["Canlı online","Pazar sabahları","48 ders"],
+   fiyat:[["Avantajlı fiyat","2026-12-04"]]},
+  {id:"dermopro", url:"/egitim/30/dermokozmetik-profesyonelleri-programi", tur:"Program",
+   ad:"Dermokozmetik Profesyonelleri Programı", alt:"", bas:"2026-12-14", bilgi:["Canlı online","Pazartesi 20.00","24 saat"],
+   fiyat:[["Erken kayıt","2026-11-28"]]},
+  {id:"yuzyuze", url:"/egitim/33/yuz-yuze-dermokozmetik-masterclass", tur:"Yüz yüze · İstanbul", yuz:true,
+   ad:"Dermokozmetik Masterclass", alt:"Yüz yüze eğitim", bas:"2026-12-16", bilgi:["Nişantaşı","8 hafta","15 kişilik kontenjan"],
+   fiyat:[["Erken kayıt","2026-11-28"],["Avantajlı fiyat","2026-12-06"]]},
+  {id:"yardimci", url:"/egitim/34/yardimci-eczaci-masterclass", tur:"Yardımcı eczacılar için",
+   ad:"Yardımcı Eczacı MasterClass", alt:"", bas:"2027-01-08", bilgi:["Canlı online","Cuma 09.00","48 saat"],
+   fiyat:[["Erken kayıt","2026-12-10"]]},
+];
+const KAYIT = [
+  {id:"otc_kayit", url:"/egitim/13/otc-masterclass-video-kayit-egitimi", tur:"Video kayıt", ad:"OTC MasterClass", alt:"Video kayıt eğitimi",
+   bilgi:"48 ders · kayıtlar + haftalık canlı dersler"},
+  {id:"dermo", url:"/egitim/28/dermokozmetik-masterclass", tur:"Kayıtlar açık", ad:"Dermokozmetik MasterClass", alt:"",
+   bilgi:"48 ders · canlı dersler"},
+  {id:"aroma", url:"/egitim/12/aromaterapi-masterclass", tur:"Kayıtlar açık", ad:"Aromaterapi MasterClass", alt:"",
+   bilgi:"48 ders · canlı online"},
+];
+/* ====================================================================== */
+
+const AY = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const AYE = ["'a","'a","'a","'a","'a","'a","'a","'a","'e","'e","'a","'a"];
+const AYK = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
+const tarih = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const bugun = (() => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); })();
+const gunFark = d => Math.round((d - bugun) / 864e5);
+const link = (url, icerik) => {
+  const u = new URL(url.startsWith("http") ? url : SITE + url);
+  u.searchParams.set("utm_source","instagram"); u.searchParams.set("utm_medium","bio");
+  u.searchParams.set("utm_campaign","link_sayfasi"); u.searchParams.set("utm_content", icerik);
+  return u.toString();
+};
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const okSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
+const saatSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+const oynatSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>';
+
+function fiyatRozet(e){
+  const f = (e.fiyat||[]).find(([,son]) => gunFark(tarih(son)) >= 0);
+  if(!f) return "";
+  const k = gunFark(tarih(f[1]));
+  const ne = k === 0 ? "bugün son gün" : k === 1 ? "yarın son gün" : `${tarih(f[1]).getDate()} ${AY[tarih(f[1]).getMonth()]}${AYE[tarih(f[1]).getMonth()]} kadar`;
+  return `<span class="rozet">${saatSvg}${f[0]} · ${ne}</span>`;
+}
+function geriSay(d){
+  const k = gunFark(d);
+  if(k === 0) return {b:"Bugün", s:"başlıyor"};
+  if(k === 1) return {b:"Yarın", s:"başlıyor"};
+  return {b:`${k} gün`, s:"sonra başlıyor"};
+}
+
+const yaklasan = EGITIMLER.filter(e => gunFark(tarih(e.bas)) >= 0).sort((a,b) => tarih(a.bas) - tarih(b.bas));
+const baslamis = EGITIMLER.filter(e => gunFark(tarih(e.bas)) < 0);
+
+/* öne çıkan: sıradaki eğitim */
+const one = document.getElementById("one");
+if(yaklasan.length){
+  const e = yaklasan[0], d = tarih(e.bas), g = geriSay(d);
+  one.href = link(e.url, e.id + "_one");
+  one.innerHTML = `
+    <svg class="halka" viewBox="0 0 200 200" aria-hidden="true">${halkaNoktalar(100,100,78,36,"#fff",.35,"#E4683A")}</svg>
+    <div class="ust"><span class="nokta"></span>Sıradaki eğitim · ${d.getDate()} ${AY[d.getMonth()]}</div>
+    <h2>${esc(e.ad)}${e.alt ? `<i>${esc(e.alt)}</i>` : ""}</h2>
+    <div class="bilgi">${e.bilgi.map(x => `<span>${esc(x)}</span>`).join("")}</div>
+    ${fiyatRozet(e)}
+    <div class="alt" style="margin-top:16px">
+      <div class="geri"><b>${g.b}</b>${g.s}</div>
+      <span class="btn">Eğitimi incele ${okSvg}</span>
+    </div>`;
+} else one.remove();
+
+/* yaklaşanlar (öne çıkan hariç) */
+const yk = document.getElementById("yaklasan");
+const kalan = yaklasan.slice(1);
+if(!kalan.length){ yk.remove(); document.getElementById("yaklasanBaslik").remove(); }
+else {
+  const aylar = [...new Set(kalan.map(e => AY[tarih(e.bas).getMonth()]))];
+  document.getElementById("donem").textContent = aylar.join(" · ");
+  yk.innerHTML = kalan.map((e,i) => { const d = tarih(e.bas); return `
+    <a class="kart g" style="animation-delay:${.28 + i*.05}s" href="${link(e.url, e.id)}" target="_blank" rel="noopener">
+      <div class="tarih${e.yuz ? " yuz" : ""}"><b>${d.getDate()}</b><small>${AYK[d.getMonth()]}</small></div>
+      <div class="metin">
+        <div class="tur">${esc(e.tur)}</div>
+        <h3>${esc(e.ad)}${e.alt ? `<i>${esc(e.alt)}</i>` : ""}</h3>
+        <p>${e.bilgi.map(esc).join(" · ")}</p>
+        ${fiyatRozet(e)}
+      </div>
+      <span class="ok">${okSvg}</span>
+    </a>`; }).join("");
+}
+
+/* kayıtla başla (+ tarihi geçmiş canlı eğitimler) */
+const kayitListe = [...baslamis.map(e => ({...e, tur:"Başladı · kayıt devam ediyor", bilgi:e.bilgi.join(" · ")})), ...KAYIT];
+document.getElementById("kayit").innerHTML = kayitListe.map((e,i) => `
+  <a class="kart g" style="animation-delay:${.38 + i*.05}s" href="${link(e.url, e.id)}" target="_blank" rel="noopener">
+    <div class="tarih kayit">${oynatSvg}</div>
+    <div class="metin">
+      <div class="tur">${esc(e.tur)}</div>
+      <h3>${esc(e.ad)}${e.alt ? `<i>${esc(e.alt)}</i>` : ""}</h3>
+      <p>${esc(e.bilgi)}</p>
+    </div>
+    <span class="ok">${okSvg}</span>
+  </a>`).join("");
+
+/* diğer linklere utm */
+document.querySelectorAll("[data-utm]").forEach(a => a.href = link(a.href, a.dataset.utm));
+
+/* noktalı yörünge halkaları */
+function halkaNoktalar(cx, cy, r, n, renk, op, vurgu){
+  let s = "";
+  for(let i = 0; i < n; i++){
+    const a = (i / n) * Math.PI * 2 - Math.PI/2, x = cx + r*Math.cos(a), y = cy + r*Math.sin(a);
+    const vur = vurgu && (i % 9 === 0);
+    const rr = vur ? 3.6 : 1.6 + 1.4*Math.abs(Math.sin(i*0.7));
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rr.toFixed(1)}" fill="${vur ? vurgu : renk}" opacity="${vur ? 1 : op}"/>`;
+  }
+  return s;
+}
+document.getElementById("halka").innerHTML =
+  halkaNoktalar(100,100,92,54,"#1B458F",.35,"#E4683A") + halkaNoktalar(100,100,70,40,"#E4683A",.25);
+document.getElementById("halka2").innerHTML = halkaNoktalar(100,100,90,50,"#1B458F",.3,"#E4683A");
+document.getElementById("portreHalka").innerHTML = halkaNoktalar(74,74,70,44,"#1B458F",.45,"#E4683A");
+
+/* Meta Pixel tıklama olayları (reklamda kitle: "eğitime tıkladı", "WhatsApp'a yazdı") */
+const pix = (...a) => { try { window.fbq && fbq(...a); } catch(e){} };
+document.addEventListener("click", ev => {
+  const a = ev.target.closest("a"); if(!a) return;
+  if(a.classList.contains("wa")) return pix("track","Contact",{content_name:"whatsapp_bilgi"});
+  const u = a.href.match(/utm_content=([^&]+)/); if(!u) return;
+  const k = u[1], e = [...EGITIMLER, ...KAYIT].find(x => k === x.id || k === x.id + "_one");
+  pix("track","ViewContent",{content_name: e ? e.ad : k, content_category:"link_sayfasi", content_ids:[k.replace(/_one$/,"")]});
+  pix("trackCustom","LinkSayfasiTiklama",{hedef:k});
+});
+/* çerez bildirimi (semauysal.com'daki gibi) */
+try {
+  if(!localStorage.getItem("su_cerez")){ const c = document.getElementById("cerez"); c.hidden = false;
+    document.getElementById("cerezTamam").onclick = () => { localStorage.setItem("su_cerez","1"); c.remove(); }; }
+  else document.getElementById("cerez").remove();
+} catch(e){}
+</script>
+</body>
+</html>
